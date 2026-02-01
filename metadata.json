@@ -1,0 +1,9 @@
+{
+  "name": "AeroAbantu",
+  "description": "An AI-powered emergency response and geolocation app that triggers SOS via voice command or button press, sharing live location with contacts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
