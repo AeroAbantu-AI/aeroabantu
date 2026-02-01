@@ -9,6 +9,7 @@ import Auth from './components/Auth';
 import Navigation from './components/Navigation';
 import AlertModal from './components/AlertModal';
 import Profile from './components/Profile';
+import { Analytics } from '@vercel/analytics/react';
 
 const AeroIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 100 100" className={className} fill="currentColor">
@@ -260,6 +261,7 @@ const App: React.FC = () => {
 
       <Navigation activeMode={mode} setMode={setMode} isDarkMode={isDarkMode} />
       {isSOSActive && <AlertModal onClose={() => setIsSOSActive(false)} />}
+      <Analytics />
     </div>
   );
 };
